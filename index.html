@@ -2,9 +2,94 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>My Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alihan — Among Us</title>
+    <!-- Подключаем пиксельный шрифт для заголовка Alihan и округлый шрифт в стиле Among Us для кнопок -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 25px 20px;
+            font-family: 'Rubik', sans-serif;
+        }
+
+        /* Красный пиксельный заголовок как на макете */
+        .logo-title {
+            font-family: 'Press Start 2P', monospace;
+            color: #ff0000;
+            font-size: 32px;
+            letter-spacing: 2px;
+            margin-bottom: 28px;
+            user-select: none;
+        }
+
+        /* Контейнер для 5 кнопок (x5) в столбик */
+        .menu-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            width: 240px;
+        }
+
+        /* Серые кнопки в стиле Among Us */
+        .among-btn {
+            display: block;
+            width: 100%;
+            background-color: #6e6e6e;
+            color: #ffffff;
+            text-decoration: none;
+            font-family: 'Rubik', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            text-align: center;
+            padding: 10px 16px;
+            border: 3px solid #9e9e9e;
+            border-radius: 6px;
+            /* Чёрная обводка букв как в интерфейсе Among Us */
+            text-shadow: 
+                -2px -2px 0 #000,  
+                 2px -2px 0 #000,
+                -2px  2px 0 #000,
+                 2px  2px 0 #000,
+                 0px  3px 0 #000;
+            transition: transform 0.1s ease, background-color 0.15s ease, border-color 0.15s ease;
+            cursor: pointer;
+        }
+
+        /* Эффект при наведении мышки (подсветка как при выборе в меню игры) */
+        .among-btn:hover {
+            background-color: #8a8a8a;
+            border-color: #ffffff;
+            transform: scale(1.03);
+        }
+
+        /* Эффект при нажатии */
+        .among-btn:active {
+            transform: scale(0.98);
+        }
+    </style>
 </head>
 <body>
-    <h1>Site is working</h1>
+
+    <div class="logo-title">Alihan</div>
+
+    <nav class="menu-buttons">
+        <a href="#history" class="among-btn">History</a>
+        <a href="#youtube" class="among-btn">Youtube</a>
+        <a href="#steam" class="among-btn">Steam</a>
+        <a href="#auser" class="among-btn">Auser</a>
+        <a href="#files" class="among-btn">files</a>
+    </nav>
+
 </body>
 </html>
