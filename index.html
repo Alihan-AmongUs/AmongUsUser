@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alihan — Among Us</title>
-    <!-- Подключаем пиксельный шрифт для заголовка Alihan и округлый шрифт в стиле Among Us для кнопок -->
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
@@ -23,7 +22,7 @@
             font-family: 'Rubik', sans-serif;
         }
 
-        /* Красный пиксельный заголовок как на макете */
+        /* Красный пиксельный заголовок Alihan */
         .logo-title {
             font-family: 'Press Start 2P', monospace;
             color: #ff0000;
@@ -33,7 +32,7 @@
             user-select: none;
         }
 
-        /* Контейнер для 5 кнопок (x5) в столбик */
+        /* Контейнер для 5 кнопок */
         .menu-buttons {
             display: flex;
             flex-direction: column;
@@ -55,7 +54,6 @@
             padding: 10px 16px;
             border: 3px solid #9e9e9e;
             border-radius: 6px;
-            /* Чёрная обводка букв как в интерфейсе Among Us */
             text-shadow: 
                 -2px -2px 0 #000,  
                  2px -2px 0 #000,
@@ -66,14 +64,12 @@
             cursor: pointer;
         }
 
-        /* Эффект при наведении мышки (подсветка как при выборе в меню игры) */
         .among-btn:hover {
             background-color: #8a8a8a;
             border-color: #ffffff;
             transform: scale(1.03);
         }
 
-        /* Эффект при нажатии */
         .among-btn:active {
             transform: scale(0.98);
         }
